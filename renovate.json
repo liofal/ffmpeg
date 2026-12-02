@@ -35,18 +35,18 @@
     }
   ],
   "pip_requirements": {
-    "fileMatch": [
-      "requirements.txt"
+    "managerFilePatterns": [
+      "/requirements.txt/"
     ]
   },
   "dockerfile": {
-    "fileMatch": [
-      "Dockerfile"
+    "managerFilePatterns": [
+      "/Dockerfile/"
     ]
   },
   "github-actions": {
-    "fileMatch": [
-      ".github/workflows/*.yml"
+    "managerFilePatterns": [
+      "/.github/workflows/*.yml/"
     ]
   },
   "labels": [
@@ -60,8 +60,10 @@
     "before 5am every weekday"
   ],
   "timezone": "Europe/Brussels",
-  "dependencyDashboard": true,
-  "dependencyDashboardTitle": "Dependency Dashboard",
+  "dependencyDashboard": {
+    "enabled": true,
+    "title": "Dependency Dashboard"
+  },
   "commitMessagePrefix": "chore(deps):",
   "commitMessageAction": "update",
   "commitMessageTopic": "{{depName}}",
